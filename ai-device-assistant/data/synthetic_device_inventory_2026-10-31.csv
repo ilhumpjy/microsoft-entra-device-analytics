@@ -1,0 +1,251 @@
+﻿displayName,owner,upnName,mdm,profileType,operatingSystem,registrationDateTime,approximateLastSignInDateTime,isManaged,isCompliant,accountEnabled
+TM10000 - Windows Device 001,,,Microsoft Intune,Pending Register,Windows,2026-10-09T00:00:00Z,,true,false,false
+TM10001 - Windows Device 002,Sofia Zainal,sofia.zainal001@example.com,Microsoft Intune,Pending Register,Windows,2026-09-17T00:00:00Z,2026-06-02T00:00:00Z,true,true,true
+TM10002 - Windows Device 003,Daniel Tan,daniel.tan002@example.com,N/A,Registered,Windows,2026-07-04T00:00:00Z,2026-06-24T00:00:00Z,false,true,true
+TM10003 - Windows Device 004,Dania Hamid,dania.hamid003@example.com,Microsoft Intune,Registered,Windows,2026-07-11T00:00:00Z,2026-07-09T00:00:00Z,true,true,true
+TM10004 - Windows Device 005,Sarah Lee,sarah.lee004@example.com,Microsoft Intune,Registered,Windows,2026-06-11T00:00:00Z,2026-09-22T00:00:00Z,true,false,true
+TM10005 - Windows Device 006,Daniel Ibrahim,daniel.ibrahim005@example.com,N/A,Registered,Windows,2026-09-12T00:00:00Z,2026-08-01T00:00:00Z,false,true,true
+TM10006 - Windows Device 007,Hana Salleh,hana.salleh006@example.com,Microsoft Intune,Pending Register,Windows,2026-01-30T00:00:00Z,2026-09-30T00:00:00Z,true,true,true
+TM10007 - Windows Device 008,Nadia Shah,nadia.shah007@example.com,Microsoft Intune,Registered,Windows,2026-04-29T00:00:00Z,2026-06-06T00:00:00Z,true,true,true
+TM10008 - Windows Device 009,Mira Kumar,mira.kumar008@example.com,,Registered,Windows,2026-09-21T00:00:00Z,2026-09-02T00:00:00Z,false,false,true
+TM10009 - Windows Device 010,Luqman Ahmad,luqman.ahmad009@example.com,Microsoft Intune,Registered,Windows,2026-08-09T00:00:00Z,2026-07-29T00:00:00Z,true,true,true
+TM10010 - Windows Device 011,Irfan Hassan,irfan.hassan010@example.com,N/A,Registered,Windows,2025-12-24T00:00:00Z,2026-05-22T00:00:00Z,false,true,true
+TM10011 - Windows Device 012,Mira Omar,mira.omar011@example.com,N/A,Registered,Windows,2026-03-09T00:00:00Z,2026-07-26T00:00:00Z,false,false,true
+TM10012 - Windows Device 013,Haziq Aziz,haziq.aziz012@example.com,,Registered,Windows,2026-07-06T00:00:00Z,2026-10-23T00:00:00Z,false,false,true
+TM10013 - Windows Device 014,Daniel Tan,daniel.tan013@example.com,,Pending Register,Windows,2026-01-14T00:00:00Z,2026-08-12T00:00:00Z,false,true,true
+TM10014 - Windows Device 015,Luqman Yusof,luqman.yusof014@example.com,N/A,Registered,Windows,2026-06-18T00:00:00Z,2026-09-26T00:00:00Z,false,true,true
+TM10015 - Windows Device 016,Irfan Low,irfan.low015@example.com,Microsoft Intune,Pending Register,Windows,2026-03-26T00:00:00Z,2026-06-04T00:00:00Z,true,true,true
+TM10016 - Windows Device 017,Adam Ravi,adam.ravi016@example.com,Microsoft Intune,Registered,Windows,2026-02-21T00:00:00Z,2026-10-08T00:00:00Z,true,false,true
+TM10017 - Windows Device 018,Alya Hamid,alya.hamid017@example.com,N/A,Pending Register,Windows,2026-10-03T00:00:00Z,2026-07-25T00:00:00Z,false,true,true
+TM10018 - Windows Device 019,Arif Wong,arif.wong018@example.com,N/A,Registered,Windows,2026-01-21T00:00:00Z,2026-10-29T00:00:00Z,false,true,true
+TM10019 - Windows Device 020,Haziq Ismail,haziq.ismail019@example.com,,Registered,Windows,2026-06-03T00:00:00Z,2026-07-12T00:00:00Z,false,true,false
+TM10020 - Windows Device 021,Irfan Ravi,irfan.ravi020@example.com,Microsoft Intune,Registered,Windows,2025-10-06T00:00:00Z,2026-09-16T00:00:00Z,true,false,true
+TM10021 - Windows Device 022,Arif Shah,arif.shah021@example.com,Microsoft Intune,Registered,Windows,2026-07-22T00:00:00Z,2026-09-22T00:00:00Z,true,true,true
+TM10022 - Windows Device 023,Arif Rahman,arif.rahman022@example.com,Microsoft Intune,Pending Register,Windows,2025-12-29T00:00:00Z,2026-08-10T00:00:00Z,true,false,true
+TM10023 - Windows Device 024,Amira Kumar,amira.kumar023@example.com,N/A,Registered,Windows,2026-07-01T00:00:00Z,,false,true,true
+TM10024 - Windows Device 025,Daniel Chong,daniel.chong024@example.com,Microsoft Intune,Registered,Windows,2025-09-09T00:00:00Z,2026-10-14T00:00:00Z,true,false,true
+TM10025 - Windows Device 026,Izzah Zainal,izzah.zainal025@example.com,Microsoft Intune,Pending Register,Windows,2026-08-08T00:00:00Z,2026-08-25T00:00:00Z,true,true,true
+TM10026 - Windows Device 027,Rayyan Kumar,rayyan.kumar026@example.com,,Pending Register,Windows,2026-04-10T00:00:00Z,2026-05-13T00:00:00Z,false,true,true
+TM10027 - Windows Device 028,Luqman Ismail,luqman.ismail027@example.com,Microsoft Intune,Registered,Windows,2026-06-27T00:00:00Z,2026-09-04T00:00:00Z,true,true,true
+TM10028 - Windows Device 029,Faris Zainal,faris.zainal028@example.com,Microsoft Intune,Registered,Windows,2026-07-06T00:00:00Z,2026-06-03T00:00:00Z,true,false,true
+TM10029 - Windows Device 030,,hana.lim029@example.com,Microsoft Intune,Registered,Windows,2026-09-27T00:00:00Z,2026-10-23T00:00:00Z,true,true,true
+TM10030 - Windows Device 031,Mira Wong,mira.wong030@example.com,N/A,Registered,Windows,2025-11-23T00:00:00Z,2026-06-29T00:00:00Z,false,true,true
+TM10031 - Windows Device 032,Faris Low,,,Pending Register,Windows,2026-03-03T00:00:00Z,2026-08-30T00:00:00Z,false,true,true
+TM10032 - Windows Device 033,Sofia Ismail,sofia.ismail032@example.com,,Registered,Windows,2025-11-28T00:00:00Z,2026-07-13T00:00:00Z,false,false,true
+TM10033 - Windows Device 034,Luqman Aziz,luqman.aziz033@example.com,Microsoft Intune,Registered,Windows,2025-11-21T00:00:00Z,2026-05-17T00:00:00Z,true,false,true
+TM10034 - Windows Device 035,Haziq Ismail,haziq.ismail034@example.com,Microsoft Intune,Pending Register,Windows,2026-10-07T00:00:00Z,2026-09-13T00:00:00Z,true,true,true
+TM10000 - Windows Device 036,Alya Wong,alya.wong035@example.com,,Registered,Windows,2026-03-09T00:00:00Z,2026-08-29T00:00:00Z,false,true,true
+TM10001 - Windows Device 037,Sofia Aziz,sofia.aziz036@example.com,Microsoft Intune,Registered,Windows,2025-12-02T00:00:00Z,2026-06-15T00:00:00Z,true,false,true
+TM10002 - Windows Device 038,Alya Hamid,alya.hamid037@example.com,,Registered,Windows,2026-02-25T00:00:00Z,2026-06-30T00:00:00Z,false,true,true
+TM10003 - Windows Device 039,Alya Ibrahim,alya.ibrahim038@example.com,,Registered,Windows,2026-10-30T00:00:00Z,2026-07-24T00:00:00Z,false,true,false
+TM10004 - Windows Device 040,Sarah Zainal,sarah.zainal039@example.com,Microsoft Intune,Pending Register,Windows,2025-11-27T00:00:00Z,2026-06-29T00:00:00Z,true,true,true
+TM10005 - Windows Device 041,Rayyan Aziz,rayyan.aziz040@example.com,Microsoft Intune,Registered,Windows,2026-01-08T00:00:00Z,2026-06-15T00:00:00Z,true,false,true
+TM10006 - Windows Device 042,Hana Low,hana.low041@example.com,Microsoft Intune,Registered,Windows,2026-03-01T00:00:00Z,2026-06-25T00:00:00Z,true,true,true
+TM10007 - Windows Device 043,Daniel Omar,daniel.omar042@example.com,Microsoft Intune,Registered,Windows,2026-09-26T00:00:00Z,2026-06-01T00:00:00Z,true,true,true
+TM10008 - Windows Device 044,Sofia Low,sofia.low043@example.com,N/A,Registered,Windows,2026-06-27T00:00:00Z,2026-06-05T00:00:00Z,false,true,true
+TM10009 - Windows Device 045,Sarah Low,sarah.low044@example.com,Microsoft Intune,Registered,Windows,2026-01-15T00:00:00Z,2026-06-20T00:00:00Z,true,false,true
+TM10010 - Windows Device 046,Haziq Lim,haziq.lim045@example.com,Microsoft Intune,Registered,Windows,2026-06-18T00:00:00Z,2026-07-22T00:00:00Z,true,true,true
+TM10011 - Windows Device 047,Haziq Hassan,haziq.hassan046@example.com,Microsoft Intune,Registered,Windows,2026-10-27T00:00:00Z,,true,true,true
+TM10012 - Windows Device 048,Rayyan Ravi,rayyan.ravi047@example.com,Microsoft Intune,Registered,Windows,2026-06-18T00:00:00Z,2026-09-28T00:00:00Z,true,true,true
+TM10013 - Windows Device 049,Amira Kumar,amira.kumar048@example.com,N/A,Registered,Windows,2026-08-12T00:00:00Z,2026-07-11T00:00:00Z,false,false,true
+TM10014 - Windows Device 050,Arif Rahman,arif.rahman049@example.com,Microsoft Intune,Registered,Windows,2025-11-24T00:00:00Z,2026-06-12T00:00:00Z,true,true,true
+TM10015 - Windows Device 051,Irfan Ismail,irfan.ismail050@example.com,Microsoft Intune,Registered,Windows,2026-09-07T00:00:00Z,2026-06-12T00:00:00Z,true,true,true
+TM10016 - Windows Device 052,Nurin Tan,nurin.tan051@example.com,N/A,Registered,Windows,2026-10-11T00:00:00Z,2026-09-09T00:00:00Z,false,true,true
+TM10017 - Windows Device 053,Irfan Aziz,irfan.aziz052@example.com,Microsoft Intune,Pending Register,Windows,2026-09-14T00:00:00Z,2026-05-22T00:00:00Z,true,false,true
+TM10018 - Windows Device 054,Aiman Lee,aiman.lee053@example.com,Microsoft Intune,Registered,Windows,2025-10-02T00:00:00Z,2026-09-28T00:00:00Z,true,true,true
+TM10019 - Windows Device 055,Luqman Zainal,luqman.zainal054@example.com,Microsoft Intune,Registered,Windows,2025-11-04T00:00:00Z,2026-07-14T00:00:00Z,true,true,true
+TM10009 - macOS Device 056,Adam Zainal,adam.zainal055@example.com,,Registered,macOS,2026-10-13T00:00:00Z,2026-07-29T00:00:00Z,false,false,true
+TM10016 - Windows Device 057,Nadia Ahmad,nadia.ahmad056@example.com,Microsoft Intune,Registered,Windows,2025-09-19T00:00:00Z,2026-10-21T00:00:00Z,true,false,true
+TM10031 - macOS Device 058,Sofia Ahmad,sofia.ahmad057@example.com,N/A,Pending Register,macOS,2025-09-27T00:00:00Z,2026-06-10T00:00:00Z,false,true,false
+TM10019 - Windows Device 059,,alya.omar058@example.com,Microsoft Intune,Registered,Windows,2026-04-03T00:00:00Z,2026-10-25T00:00:00Z,true,true,true
+TM10052 - macOS Device 060,Mira Wong,mira.wong059@example.com,,Registered,macOS,2026-08-11T00:00:00Z,2026-05-05T00:00:00Z,false,true,true
+TM10004 - Android Device 061,Mira Tan,mira.tan060@example.com,Microsoft Intune,Registered,Android,2025-09-08T00:00:00Z,2026-07-06T00:00:00Z,true,false,true
+TM10029 - Windows Device 062,Aiman Tan,aiman.tan061@example.com,Microsoft Intune,Registered,Windows,2026-04-10T00:00:00Z,2026-08-08T00:00:00Z,true,true,true
+TM10035 - Windows Device 063,Arif Ibrahim,,Microsoft Intune,Registered,Windows,2025-11-18T00:00:00Z,2026-06-16T00:00:00Z,true,true,true
+TM10014 - Windows Device 064,Alya Low,alya.low063@example.com,N/A,Registered,Windows,2026-06-18T00:00:00Z,2026-10-22T00:00:00Z,false,true,true
+TM10055 - Windows Device 065,Haziq Hamid,haziq.hamid064@example.com,,Registered,Windows,2025-12-25T00:00:00Z,2026-06-23T00:00:00Z,false,false,true
+TM10024 - Windows Device 066,Hana Hamid,hana.hamid065@example.com,Microsoft Intune,Pending Register,Windows,2026-10-31T00:00:00Z,2026-06-20T00:00:00Z,true,true,true
+TM10055 - Windows Device 067,Haziq Shah,haziq.shah066@example.com,Microsoft Intune,Registered,Windows,2026-05-24T00:00:00Z,2026-05-15T00:00:00Z,true,false,true
+TM10064 - Windows Device 068,Sarah Lee,sarah.lee067@example.com,N/A,Registered,Windows,2026-04-08T00:00:00Z,2026-05-06T00:00:00Z,false,true,true
+TM10016 - Windows Device 069,Sarah Ibrahim,sarah.ibrahim068@example.com,,Registered,Windows,2026-10-24T00:00:00Z,2026-09-17T00:00:00Z,false,false,true
+TM10000 - Windows Device 070,Nadia Tan,nadia.tan069@example.com,,Registered,Windows,2026-03-25T00:00:00Z,,false,true,true
+TM10056 - Android Device 071,Rayyan Ravi,rayyan.ravi070@example.com,Microsoft Intune,Registered,Android,2026-03-03T00:00:00Z,2026-09-18T00:00:00Z,true,true,true
+TM10042 - Windows Device 072,Mira Kumar,mira.kumar071@example.com,Microsoft Intune,Registered,Windows,2026-07-08T00:00:00Z,2026-09-11T00:00:00Z,true,true,true
+TM10005 - Windows Device 073,Izzah Shah,izzah.shah072@example.com,,Pending Register,Windows,2025-10-03T00:00:00Z,2026-10-13T00:00:00Z,false,false,true
+TM10024 - macOS Device 074,Farid Chong,farid.chong073@example.com,Microsoft Intune,Registered,macOS,2026-04-10T00:00:00Z,2026-08-30T00:00:00Z,true,true,true
+TM10013 - Android Device 075,Mira Omar,mira.omar074@example.com,Microsoft Intune,Pending Register,Android,2025-09-15T00:00:00Z,2026-05-06T00:00:00Z,true,true,true
+TM10031 - Windows Device 076,Luqman Yusof,luqman.yusof075@example.com,,Registered,Windows,2025-09-16T00:00:00Z,2026-07-05T00:00:00Z,false,true,true
+TM10064 - Android Device 077,Dania Salleh,dania.salleh076@example.com,Microsoft Intune,Pending Register,Android,2026-08-11T00:00:00Z,2026-07-02T00:00:00Z,true,false,false
+TM10031 - macOS Device 078,Irfan Ravi,irfan.ravi077@example.com,Microsoft Intune,Registered,macOS,2026-02-25T00:00:00Z,2026-05-24T00:00:00Z,true,false,true
+TM10056 - Windows Device 079,Nadia Lim,nadia.lim078@example.com,N/A,Pending Register,Windows,2026-06-14T00:00:00Z,2026-08-07T00:00:00Z,false,true,true
+TM10010 - Windows Device 080,Adam Lim,adam.lim079@example.com,Microsoft Intune,Registered,Windows,2026-04-18T00:00:00Z,2026-05-07T00:00:00Z,true,true,true
+TM10008 - Android Device 081,Sarah Lee,sarah.lee080@example.com,Microsoft Intune,Pending Register,Android,2026-01-27T00:00:00Z,2026-07-04T00:00:00Z,true,false,true
+TM10026 - Android Device 082,Farid Low,farid.low081@example.com,,Pending Register,Android,2025-11-09T00:00:00Z,2026-10-26T00:00:00Z,false,true,true
+TM10000 - Windows Device 083,Nadia Ibrahim,nadia.ibrahim082@example.com,,Registered,Windows,2026-03-31T00:00:00Z,2026-06-16T00:00:00Z,false,true,true
+TM10028 - Windows Device 084,Sarah Chong,sarah.chong083@example.com,,Registered,Windows,2026-10-17T00:00:00Z,2026-07-24T00:00:00Z,false,true,true
+TM10021 - Android Device 085,Adam Shah,adam.shah084@example.com,N/A,Pending Register,Android,2026-01-31T00:00:00Z,2026-10-25T00:00:00Z,false,false,true
+TM10003 - Windows Device 086,Sarah Yusof,sarah.yusof085@example.com,,Registered,Windows,2026-10-06T00:00:00Z,2026-10-19T00:00:00Z,false,true,true
+TM10041 - Windows Device 087,Luqman Lee,luqman.lee086@example.com,,Registered,Windows,2026-05-12T00:00:00Z,2026-07-26T00:00:00Z,false,true,true
+TM10032 - Windows Device 088,,izzah.rahman087@example.com,Microsoft Intune,Registered,Windows,2025-10-13T00:00:00Z,2026-06-15T00:00:00Z,true,true,true
+TM10028 - macOS Device 089,Daniel Aziz,daniel.aziz088@example.com,Microsoft Intune,Registered,macOS,2025-10-10T00:00:00Z,2026-10-24T00:00:00Z,true,false,true
+TM10002 - iOS Device 090,Adam Lim,adam.lim089@example.com,N/A,Registered,iOS,2026-08-28T00:00:00Z,2026-07-02T00:00:00Z,false,true,true
+TM10027 - Android Device 091,Irfan Ahmad,irfan.ahmad090@example.com,Microsoft Intune,Registered,Android,2026-08-07T00:00:00Z,2026-05-29T00:00:00Z,true,true,true
+TM10039 - Windows Device 092,Faris Rahman,faris.rahman091@example.com,,Pending Register,Windows,2026-05-25T00:00:00Z,2026-06-06T00:00:00Z,false,true,true
+TM10025 - Windows Device 093,Faris Lim,faris.lim092@example.com,N/A,Registered,Windows,2026-09-09T00:00:00Z,,false,false,true
+TM10015 - iOS Device 094,Hana Ahmad,,Microsoft Intune,Registered,iOS,2026-02-01T00:00:00Z,2026-07-14T00:00:00Z,true,true,true
+TM10064 - macOS Device 095,Haziq Rahman,haziq.rahman094@example.com,,Registered,macOS,2026-03-30T00:00:00Z,2026-06-28T00:00:00Z,false,true,true
+TM10046 - macOS Device 096,Luqman Yusof,luqman.yusof095@example.com,N/A,Registered,macOS,2026-03-23T00:00:00Z,2026-09-16T00:00:00Z,false,true,false
+TM10061 - Android Device 097,Sarah Low,sarah.low096@example.com,Microsoft Intune,Registered,Android,2026-06-16T00:00:00Z,2026-08-10T00:00:00Z,true,false,true
+TM10035 - Android Device 098,Mira Salleh,mira.salleh097@example.com,Microsoft Intune,Pending Register,Android,2026-01-13T00:00:00Z,2026-05-28T00:00:00Z,true,true,true
+TM10003 - Android Device 099,Haziq Omar,haziq.omar098@example.com,Microsoft Intune,Registered,Android,2026-02-24T00:00:00Z,2026-09-07T00:00:00Z,true,true,true
+TM10043 - Windows Device 100,Nurin Wong,nurin.wong099@example.com,Microsoft Intune,Registered,Windows,2026-01-20T00:00:00Z,2026-10-29T00:00:00Z,true,false,true
+TM10030 - macOS Device 101,Sarah Chong,sarah.chong100@example.com,,Pending Register,macOS,2026-01-20T00:00:00Z,2026-08-31T00:00:00Z,false,false,true
+TM10057 - Windows Device 102,Daniel Kumar,daniel.kumar101@example.com,Microsoft Intune,Registered,Windows,2026-07-10T00:00:00Z,2026-07-20T00:00:00Z,true,true,true
+TM10047 - Android Device 103,Dania Ravi,dania.ravi102@example.com,Microsoft Intune,Registered,Android,2026-10-14T00:00:00Z,2026-06-13T00:00:00Z,true,true,true
+TM10058 - Windows Device 104,Nadia Wong,nadia.wong103@example.com,Microsoft Intune,Registered,Windows,2026-07-05T00:00:00Z,2026-10-01T00:00:00Z,true,true,true
+TM10015 - macOS Device 105,Dania Omar,dania.omar104@example.com,Microsoft Intune,Pending Register,macOS,2026-07-25T00:00:00Z,2026-09-06T00:00:00Z,true,false,true
+TM10036 - Windows Device 106,Rayyan Kumar,rayyan.kumar105@example.com,Microsoft Intune,Registered,Windows,2026-07-07T00:00:00Z,2026-07-31T00:00:00Z,true,true,true
+TM10001 - macOS Device 107,Dania Yusof,dania.yusof106@example.com,N/A,Registered,macOS,2026-06-13T00:00:00Z,2026-10-20T00:00:00Z,false,true,true
+TM10037 - macOS Device 108,Adam Chong,adam.chong107@example.com,,Registered,macOS,2026-09-09T00:00:00Z,2026-10-28T00:00:00Z,false,true,true
+TM10061 - Android Device 109,Haziq Omar,haziq.omar108@example.com,Microsoft Intune,Pending Register,Android,2026-10-05T00:00:00Z,2026-08-28T00:00:00Z,true,false,true
+TM10008 - Android Device 110,Izzah Hassan,izzah.hassan109@example.com,Microsoft Intune,Registered,Android,2026-01-09T00:00:00Z,2026-05-23T00:00:00Z,true,true,true
+TM10019 - iOS Device 111,Nadia Hassan,nadia.hassan110@example.com,N/A,Pending Register,iOS,2026-06-26T00:00:00Z,2026-10-01T00:00:00Z,false,false,true
+TM10028 - iOS Device 112,Farid Salleh,farid.salleh111@example.com,Microsoft Intune,Pending Register,iOS,2026-03-19T00:00:00Z,2026-08-16T00:00:00Z,true,true,true
+TM10007 - iOS Device 113,Sofia Tan,sofia.tan112@example.com,Microsoft Intune,Registered,iOS,2025-12-15T00:00:00Z,2026-09-07T00:00:00Z,true,false,true
+TM10020 - Windows Device 114,Alya Zainal,alya.zainal113@example.com,,Registered,Windows,2026-09-23T00:00:00Z,2026-09-21T00:00:00Z,false,true,true
+TM10057 - macOS Device 115,Nurin Chong,nurin.chong114@example.com,Microsoft Intune,Registered,macOS,2026-06-04T00:00:00Z,2026-10-23T00:00:00Z,true,true,false
+TM10036 - macOS Device 116,Luqman Hassan,luqman.hassan115@example.com,N/A,Registered,macOS,2025-11-14T00:00:00Z,,false,true,true
+TM10025 - Android Device 117,,sofia.zainal116@example.com,Microsoft Intune,Registered,Android,2026-07-08T00:00:00Z,2026-05-19T00:00:00Z,true,false,true
+TM10018 - Windows Device 118,Hana Omar,hana.omar117@example.com,,Pending Register,Windows,2025-09-21T00:00:00Z,2026-08-14T00:00:00Z,false,true,true
+TM10015 - Android Device 119,Nadia Ibrahim,nadia.ibrahim118@example.com,,Pending Register,Android,2026-06-14T00:00:00Z,2026-06-25T00:00:00Z,false,true,true
+TM10010 - iOS Device 120,Hana Hamid,hana.hamid119@example.com,Microsoft Intune,Registered,iOS,2026-10-11T00:00:00Z,2026-05-30T00:00:00Z,true,true,true
+TM10011 - Windows Device 121,Faris Low,faris.low120@example.com,N/A,Registered,Windows,2026-10-21T00:00:00Z,2026-05-12T00:00:00Z,false,false,true
+TM10005 - Windows Device 122,Izzah Ravi,izzah.ravi121@example.com,Microsoft Intune,Registered,Windows,2025-12-02T00:00:00Z,2026-07-10T00:00:00Z,true,false,true
+TM10055 - macOS Device 123,Izzah Hassan,izzah.hassan122@example.com,Microsoft Intune,Pending Register,macOS,2026-03-05T00:00:00Z,2026-08-03T00:00:00Z,true,true,true
+TM10041 - macOS Device 124,Sofia Omar,sofia.omar123@example.com,Microsoft Intune,Pending Register,macOS,2026-05-16T00:00:00Z,2026-07-18T00:00:00Z,true,true,true
+TM10051 - iOS Device 125,Hana Salleh,,Microsoft Intune,Registered,iOS,2026-09-16T00:00:00Z,2026-08-12T00:00:00Z,true,false,true
+TM10014 - Android Device 126,Arif Rahman,arif.rahman125@example.com,,Pending Register,Android,2025-11-29T00:00:00Z,2026-06-15T00:00:00Z,false,true,true
+TM10006 - Windows Device 127,Arif Ahmad,arif.ahmad126@example.com,Microsoft Intune,Pending Register,Windows,2025-12-17T00:00:00Z,2026-06-26T00:00:00Z,true,true,true
+TM10026 - Windows Device 128,Dania Yusof,dania.yusof127@example.com,Microsoft Intune,Pending Register,Windows,2026-06-06T00:00:00Z,2026-07-11T00:00:00Z,true,true,true
+TM10003 - macOS Device 129,Nurin Lim,nurin.lim128@example.com,N/A,Registered,macOS,2025-11-02T00:00:00Z,2026-09-21T00:00:00Z,false,false,true
+TM10001 - iOS Device 130,Sarah Hassan,sarah.hassan129@example.com,Microsoft Intune,Pending Register,iOS,2026-07-08T00:00:00Z,2026-10-02T00:00:00Z,true,true,true
+TM10019 - Android Device 131,Nadia Ravi,nadia.ravi130@example.com,,Pending Register,Android,2025-11-04T00:00:00Z,2026-08-23T00:00:00Z,false,true,true
+TM10060 - Windows Device 132,Luqman Zainal,luqman.zainal131@example.com,N/A,Registered,Windows,2026-08-18T00:00:00Z,2026-07-25T00:00:00Z,false,true,true
+TM10017 - Windows Device 133,Irfan Hamid,irfan.hamid132@example.com,Microsoft Intune,Registered,Windows,2026-05-10T00:00:00Z,2026-06-24T00:00:00Z,true,false,true
+TM10036 - macOS Device 134,Nadia Low,nadia.low133@example.com,Microsoft Intune,Pending Register,macOS,2026-01-08T00:00:00Z,2026-05-16T00:00:00Z,true,true,false
+TM10057 - iOS Device 135,Izzah Ahmad,izzah.ahmad134@example.com,,Pending Register,iOS,2026-05-14T00:00:00Z,2026-06-12T00:00:00Z,false,true,true
+TM10041 - Windows Device 136,Mira Low,mira.low135@example.com,Microsoft Intune,Pending Register,Windows,2026-04-18T00:00:00Z,2026-09-02T00:00:00Z,true,true,true
+TM10040 - macOS Device 137,Izzah Ibrahim,izzah.ibrahim136@example.com,,Registered,macOS,2026-10-22T00:00:00Z,2026-05-18T00:00:00Z,false,false,true
+TM10004 - Windows Device 138,Arif Low,arif.low137@example.com,Microsoft Intune,Pending Register,Windows,2026-05-15T00:00:00Z,2026-10-06T00:00:00Z,true,true,true
+TM10058 - Windows Device 139,Adam Hamid,adam.hamid138@example.com,,Registered,Windows,2025-11-30T00:00:00Z,,false,true,true
+TM10033 - Windows Device 140,Nurin Ibrahim,nurin.ibrahim139@example.com,N/A,Registered,Windows,2025-12-03T00:00:00Z,2026-10-11T00:00:00Z,false,true,true
+TM10048 - Windows Device 141,Izzah Zainal,izzah.zainal140@example.com,Microsoft Intune,Registered,Windows,2026-10-13T00:00:00Z,2026-05-26T00:00:00Z,true,false,true
+TM10036 - Windows Device 142,Daniel Hamid,daniel.hamid141@example.com,,Registered,Windows,2026-09-11T00:00:00Z,2026-05-22T00:00:00Z,false,true,true
+TM10021 - macOS Device 143,Nadia Rahman,nadia.rahman142@example.com,Microsoft Intune,Registered,macOS,2026-10-08T00:00:00Z,2026-08-09T00:00:00Z,true,true,true
+TM10045 - Windows Device 144,Sarah Yusof,sarah.yusof143@example.com,N/A,Pending Register,Windows,2026-06-28T00:00:00Z,2026-06-18T00:00:00Z,false,false,true
+TM10023 - Windows Device 145,Alya Hassan,alya.hassan144@example.com,,Registered,Windows,2025-12-23T00:00:00Z,2026-07-26T00:00:00Z,false,false,true
+TM10018 - Windows Device 146,,luqman.wong145@example.com,,Registered,Windows,2026-03-10T00:00:00Z,2026-08-27T00:00:00Z,false,true,true
+TM10036 - macOS Device 147,Dania Omar,dania.omar146@example.com,N/A,Registered,macOS,2026-09-24T00:00:00Z,2026-07-10T00:00:00Z,false,true,true
+TM10038 - macOS Device 148,Sarah Wong,sarah.wong147@example.com,,Registered,macOS,2026-03-12T00:00:00Z,2026-08-15T00:00:00Z,false,true,true
+TM10061 - Windows Device 149,Mira Ibrahim,mira.ibrahim148@example.com,Microsoft Intune,Registered,Windows,2026-01-12T00:00:00Z,2026-08-01T00:00:00Z,true,false,true
+TM10002 - macOS Device 150,Farid Wong,farid.wong149@example.com,N/A,Registered,macOS,2026-10-27T00:00:00Z,2026-06-09T00:00:00Z,false,true,true
+TM10063 - Windows Device 151,Mira Shah,mira.shah150@example.com,Microsoft Intune,Registered,Windows,2025-09-16T00:00:00Z,2026-08-02T00:00:00Z,true,true,true
+TM10032 - macOS Device 152,Adam Ismail,adam.ismail151@example.com,Microsoft Intune,Registered,macOS,2025-12-14T00:00:00Z,2026-05-19T00:00:00Z,true,true,true
+TM10056 - Windows Device 153,Faris Ahmad,faris.ahmad152@example.com,Microsoft Intune,Registered,Windows,2025-10-22T00:00:00Z,2026-09-28T00:00:00Z,true,false,false
+TM10041 - macOS Device 154,Sarah Omar,sarah.omar153@example.com,N/A,Registered,macOS,2026-10-05T00:00:00Z,2026-06-15T00:00:00Z,false,true,true
+TM10064 - Windows Device 155,Alya Wong,alya.wong154@example.com,Microsoft Intune,Registered,Windows,2026-02-27T00:00:00Z,2026-08-17T00:00:00Z,true,false,true
+TM10059 - Windows Device 156,Adam Lim,,N/A,Pending Register,Windows,2025-11-19T00:00:00Z,2026-05-12T00:00:00Z,false,true,true
+TM10046 - Windows Device 157,Farid Rahman,farid.rahman156@example.com,,Pending Register,Windows,2026-06-18T00:00:00Z,2026-06-16T00:00:00Z,false,false,true
+TM10047 - macOS Device 158,Irfan Low,irfan.low157@example.com,Microsoft Intune,Registered,macOS,2026-04-19T00:00:00Z,2026-05-21T00:00:00Z,true,true,true
+TM10029 - Android Device 159,Aiman Shah,aiman.shah158@example.com,Microsoft Intune,Registered,Android,2026-01-17T00:00:00Z,2026-08-09T00:00:00Z,true,true,true
+TM10059 - macOS Device 160,Nadia Hamid,nadia.hamid159@example.com,Microsoft Intune,Registered,macOS,2026-09-02T00:00:00Z,2026-09-26T00:00:00Z,true,true,true
+TM10038 - Android Device 161,Sofia Ismail,sofia.ismail160@example.com,,Registered,Android,2026-07-03T00:00:00Z,2026-06-16T00:00:00Z,false,false,true
+TM10058 - Windows Device 162,Dania Hamid,dania.hamid161@example.com,Microsoft Intune,Pending Register,Windows,2026-01-04T00:00:00Z,,true,true,true
+TM10062 - iOS Device 163,Sarah Wong,sarah.wong162@example.com,Microsoft Intune,Registered,iOS,2026-10-15T00:00:00Z,2026-05-08T00:00:00Z,true,true,true
+TM10056 - Android Device 164,Mira Ahmad,mira.ahmad163@example.com,N/A,Registered,Android,2026-09-11T00:00:00Z,2026-05-09T00:00:00Z,false,true,true
+TM10045 - Windows Device 165,Farid Wong,farid.wong164@example.com,Microsoft Intune,Pending Register,Windows,2026-07-26T00:00:00Z,2026-09-30T00:00:00Z,true,false,true
+TM10027 - macOS Device 166,Nurin Rahman,nurin.rahman165@example.com,Microsoft Intune,Registered,macOS,2026-10-06T00:00:00Z,2026-08-07T00:00:00Z,true,false,true
+TM10026 - Windows Device 167,Dania Tan,dania.tan166@example.com,Microsoft Intune,Registered,Windows,2026-01-04T00:00:00Z,2026-09-06T00:00:00Z,true,true,true
+TM10018 - iOS Device 168,Aiman Wong,aiman.wong167@example.com,Microsoft Intune,Registered,iOS,2026-08-18T00:00:00Z,2026-09-28T00:00:00Z,true,true,true
+TM10014 - macOS Device 169,Aiman Yusof,aiman.yusof168@example.com,N/A,Registered,macOS,2026-10-24T00:00:00Z,2026-08-01T00:00:00Z,false,false,true
+TM10041 - Windows Device 170,Alya Wong,alya.wong169@example.com,N/A,Pending Register,Windows,2026-10-05T00:00:00Z,2026-09-29T00:00:00Z,false,true,true
+TM10014 - macOS Device 171,Daniel Chong,daniel.chong170@example.com,,Registered,macOS,2026-10-25T00:00:00Z,2026-07-31T00:00:00Z,false,true,true
+TM10064 - Windows Device 172,Nurin Aziz,nurin.aziz171@example.com,,Registered,Windows,2025-10-24T00:00:00Z,2026-05-16T00:00:00Z,false,true,false
+TM10003 - Windows Device 173,Izzah Ibrahim,izzah.ibrahim172@example.com,,Registered,Windows,2026-03-27T00:00:00Z,2026-05-09T00:00:00Z,false,false,true
+TM10056 - Windows Device 174,Daniel Lee,daniel.lee173@example.com,Microsoft Intune,Registered,Windows,2025-12-24T00:00:00Z,2026-09-24T00:00:00Z,true,true,true
+TM10035 - iOS Device 175,,faris.zainal174@example.com,N/A,Pending Register,iOS,2025-11-01T00:00:00Z,2026-08-09T00:00:00Z,false,true,true
+TM10037 - Android Device 176,Arif Shah,arif.shah175@example.com,N/A,Registered,Android,2026-03-25T00:00:00Z,2026-10-06T00:00:00Z,false,true,true
+TM10027 - Android Device 177,Luqman Lim,luqman.lim176@example.com,,Pending Register,Android,2026-04-03T00:00:00Z,2026-08-06T00:00:00Z,false,false,true
+TM10053 - macOS Device 178,Sofia Lee,sofia.lee177@example.com,Microsoft Intune,Registered,macOS,2026-03-27T00:00:00Z,2026-08-12T00:00:00Z,true,true,true
+TM10019 - macOS Device 179,Izzah Hassan,izzah.hassan178@example.com,,Registered,macOS,2026-09-15T00:00:00Z,2026-10-10T00:00:00Z,false,true,true
+TM10012 - macOS Device 180,Amira Yusof,amira.yusof179@example.com,Microsoft Intune,Registered,macOS,2026-01-20T00:00:00Z,2026-10-16T00:00:00Z,true,true,true
+TM10052 - Windows Device 181,Sarah Aziz,sarah.aziz180@example.com,Microsoft Intune,Registered,Windows,2026-06-06T00:00:00Z,2026-05-31T00:00:00Z,true,false,true
+TM10013 - iOS Device 182,Arif Tan,arif.tan181@example.com,Microsoft Intune,Pending Register,iOS,2026-08-13T00:00:00Z,2026-05-16T00:00:00Z,true,true,true
+TM10013 - Windows Device 183,Dania Ahmad,dania.ahmad182@example.com,,Pending Register,Windows,2026-09-03T00:00:00Z,2026-08-21T00:00:00Z,false,true,true
+TM10003 - iOS Device 184,Irfan Rahman,irfan.rahman183@example.com,Microsoft Intune,Registered,iOS,2026-07-31T00:00:00Z,2026-08-23T00:00:00Z,true,true,true
+TM10044 - Windows Device 185,Alya Yusof,alya.yusof184@example.com,Microsoft Intune,Pending Register,Windows,2026-01-15T00:00:00Z,,true,false,true
+TM10018 - macOS Device 186,Aiman Hassan,aiman.hassan185@example.com,,Registered,macOS,2025-10-14T00:00:00Z,2026-06-18T00:00:00Z,false,true,true
+TM10053 - Android Device 187,Haziq Omar,,N/A,Registered,Android,2026-04-25T00:00:00Z,2026-08-13T00:00:00Z,false,true,true
+TM10010 - Windows Device 188,Adam Omar,adam.omar187@example.com,Microsoft Intune,Registered,Windows,2026-10-20T00:00:00Z,2026-10-19T00:00:00Z,true,false,true
+TM10056 - macOS Device 189,Sarah Chong,sarah.chong188@example.com,Microsoft Intune,Pending Register,macOS,2025-12-25T00:00:00Z,2026-07-10T00:00:00Z,true,false,true
+TM10027 - iOS Device 190,Sofia Ahmad,sofia.ahmad189@example.com,N/A,Registered,iOS,2026-03-25T00:00:00Z,2026-10-03T00:00:00Z,false,true,true
+TM10062 - iOS Device 191,Nadia Aziz,nadia.aziz190@example.com,Microsoft Intune,Registered,iOS,2026-07-11T00:00:00Z,2026-07-22T00:00:00Z,true,true,false
+TM10026 - Windows Device 192,Rayyan Yusof,rayyan.yusof191@example.com,Microsoft Intune,Registered,Windows,2025-10-05T00:00:00Z,2026-08-27T00:00:00Z,true,true,true
+TM10015 - Windows Device 193,Izzah Hamid,izzah.hamid192@example.com,N/A,Pending Register,Windows,2026-08-03T00:00:00Z,2026-09-28T00:00:00Z,false,false,true
+TM10029 - iOS Device 194,Dania Ahmad,dania.ahmad193@example.com,,Registered,iOS,2026-09-25T00:00:00Z,2026-07-22T00:00:00Z,false,true,true
+TM10002 - Android Device 195,Daniel Lee,daniel.lee194@example.com,,Pending Register,Android,2026-01-10T00:00:00Z,2026-07-14T00:00:00Z,false,true,true
+TM10037 - Windows Device 196,Farid Rahman,farid.rahman195@example.com,Microsoft Intune,Pending Register,Windows,2026-05-18T00:00:00Z,2026-09-18T00:00:00Z,true,true,true
+TM10011 - Android Device 197,Sofia Lim,sofia.lim196@example.com,N/A,Pending Register,Android,2026-03-22T00:00:00Z,2026-06-03T00:00:00Z,false,false,true
+TM10010 - Android Device 198,Nadia Lee,nadia.lee197@example.com,Microsoft Intune,Registered,Android,2026-07-10T00:00:00Z,2026-08-07T00:00:00Z,true,true,true
+TM10014 - iOS Device 199,Arif Tan,arif.tan198@example.com,Microsoft Intune,Registered,iOS,2025-09-29T00:00:00Z,2026-08-03T00:00:00Z,true,false,true
+TM10030 - Windows Device 200,Adam Wong,adam.wong199@example.com,Microsoft Intune,Registered,Windows,2026-07-22T00:00:00Z,2026-09-17T00:00:00Z,true,true,true
+TM10022 - macOS Device 201,Izzah Salleh,izzah.salleh200@example.com,N/A,Pending Register,macOS,2025-10-10T00:00:00Z,2026-06-09T00:00:00Z,false,false,true
+TM10041 - macOS Device 202,Haziq Yusof,haziq.yusof201@example.com,,Pending Register,macOS,2026-03-20T00:00:00Z,2026-10-14T00:00:00Z,false,true,true
+TM10038 - Windows Device 203,Faris Aziz,faris.aziz202@example.com,Microsoft Intune,Registered,Windows,2026-05-04T00:00:00Z,2026-06-24T00:00:00Z,true,true,true
+TM10059 - Android Device 204,,hana.aziz203@example.com,Microsoft Intune,Registered,Android,2026-04-26T00:00:00Z,2026-08-19T00:00:00Z,true,true,true
+TM10064 - Android Device 205,Luqman Low,luqman.low204@example.com,N/A,Pending Register,Android,2026-10-31T00:00:00Z,2026-10-21T00:00:00Z,false,false,true
+TM10024 - Windows Device 206,Nurin Chong,nurin.chong205@example.com,,Registered,Windows,2026-02-17T00:00:00Z,2026-09-23T00:00:00Z,false,true,true
+TM10013 - Windows Device 207,Daniel Ravi,daniel.ravi206@example.com,Microsoft Intune,Registered,Windows,2025-12-05T00:00:00Z,2026-09-17T00:00:00Z,true,true,true
+TM10056 - Android Device 208,Arif Ravi,arif.ravi207@example.com,Microsoft Intune,Registered,Android,2025-12-23T00:00:00Z,,true,true,true
+TM10036 - Android Device 209,Sarah Lee,sarah.lee208@example.com,Microsoft Intune,Pending Register,Android,2025-11-18T00:00:00Z,2026-05-31T00:00:00Z,true,false,true
+TM10008 - Windows Device 210,Sofia Zainal,sofia.zainal209@example.com,Microsoft Intune,Registered,Windows,2025-11-18T00:00:00Z,2026-07-25T00:00:00Z,true,false,false
+TM10019 - Windows Device 211,Daniel Low,daniel.low210@example.com,Microsoft Intune,Registered,Windows,2025-11-26T00:00:00Z,2026-09-25T00:00:00Z,true,true,true
+TM10050 - Windows Device 212,Nurin Hassan,nurin.hassan211@example.com,Microsoft Intune,Pending Register,Windows,2026-05-26T00:00:00Z,2026-06-10T00:00:00Z,true,true,true
+TM10016 - macOS Device 213,Arif Hassan,arif.hassan212@example.com,N/A,Pending Register,macOS,2025-12-05T00:00:00Z,2026-05-13T00:00:00Z,false,false,true
+TM10046 - Windows Device 214,Amira Kumar,amira.kumar213@example.com,,Registered,Windows,2026-07-31T00:00:00Z,2026-09-07T00:00:00Z,false,true,true
+TM10024 - Windows Device 215,Adam Yusof,adam.yusof214@example.com,N/A,Registered,Windows,2026-09-22T00:00:00Z,2026-08-17T00:00:00Z,false,true,true
+EXT2017 - Shared Windows Device 216,Hana Lee,hana.lee215@example.com,N/A,Registered,Windows,2025-10-04T00:00:00Z,2026-05-26T00:00:00Z,false,true,true
+EXT2012 - Shared Android Device 217,Alya Shah,alya.shah216@example.com,Microsoft Intune,Pending Register,Android,2025-09-12T00:00:00Z,2026-09-19T00:00:00Z,true,false,true
+EXT2013 - Shared Windows Device 218,Mira Salleh,,Microsoft Intune,Pending Register,Windows,2025-12-23T00:00:00Z,2026-08-20T00:00:00Z,true,true,true
+EXT2017 - Shared iOS Device 219,Izzah Tan,izzah.tan218@example.com,,Pending Register,iOS,2026-04-26T00:00:00Z,2026-05-11T00:00:00Z,false,true,true
+EXT2009 - Shared Windows Device 220,Arif Hamid,arif.hamid219@example.com,Microsoft Intune,Registered,Windows,2026-08-10T00:00:00Z,2026-09-10T00:00:00Z,true,true,true
+EXT2001 - Shared iOS Device 221,Amira Zainal,amira.zainal220@example.com,Microsoft Intune,Registered,iOS,2026-09-09T00:00:00Z,2026-06-21T00:00:00Z,true,false,true
+EXT2002 - Shared iOS Device 222,Luqman Ravi,luqman.ravi221@example.com,Microsoft Intune,Pending Register,iOS,2026-10-27T00:00:00Z,2026-07-12T00:00:00Z,true,true,true
+EXT2014 - Shared Android Device 223,Sarah Aziz,sarah.aziz222@example.com,Microsoft Intune,Registered,Android,2026-04-12T00:00:00Z,2026-06-25T00:00:00Z,true,true,true
+EXT2012 - Shared iOS Device 224,Mira Rahman,mira.rahman223@example.com,Microsoft Intune,Registered,iOS,2026-05-21T00:00:00Z,2026-10-06T00:00:00Z,true,true,true
+EXT2004 - Shared iOS Device 225,Izzah Yusof,izzah.yusof224@example.com,,Pending Register,iOS,2025-10-08T00:00:00Z,2026-05-04T00:00:00Z,false,false,true
+EXT2019 - Shared Android Device 226,Aiman Wong,aiman.wong225@example.com,Microsoft Intune,Pending Register,Android,2026-07-13T00:00:00Z,2026-09-23T00:00:00Z,true,true,true
+EXT2009 - Shared iOS Device 227,Sofia Aziz,sofia.aziz226@example.com,Microsoft Intune,Pending Register,iOS,2026-07-01T00:00:00Z,2026-07-16T00:00:00Z,true,true,true
+EXT2003 - Shared Windows Device 228,Dania Rahman,dania.rahman227@example.com,Microsoft Intune,Registered,Windows,2025-12-12T00:00:00Z,2026-06-22T00:00:00Z,true,true,true
+EXT2009 - Shared Android Device 229,Nurin Ahmad,nurin.ahmad228@example.com,Microsoft Intune,Pending Register,Android,2026-06-30T00:00:00Z,2026-06-07T00:00:00Z,true,false,false
+EXT2002 - Shared iOS Device 230,Daniel Ravi,daniel.ravi229@example.com,,Registered,iOS,2026-01-26T00:00:00Z,2026-06-24T00:00:00Z,false,true,true
+EXT2015 - Shared Windows Device 231,Farid Ahmad,farid.ahmad230@example.com,Microsoft Intune,Registered,Windows,2026-06-24T00:00:00Z,,true,true,true
+EXT2011 - Shared Windows Device 232,Sofia Low,sofia.low231@example.com,Microsoft Intune,Registered,Windows,2025-10-20T00:00:00Z,2026-08-07T00:00:00Z,true,false,true
+EXT2011 - Shared iOS Device 233,,alya.salleh232@example.com,Microsoft Intune,Registered,iOS,2025-11-09T00:00:00Z,2026-07-01T00:00:00Z,true,false,true
+EXT2002 - Shared iOS Device 234,Hana Kumar,hana.kumar233@example.com,Microsoft Intune,Registered,iOS,2026-07-20T00:00:00Z,2026-10-20T00:00:00Z,true,true,true
+EXT2010 - Shared Windows Device 235,Farid Zainal,farid.zainal234@example.com,Microsoft Intune,Pending Register,Windows,2026-03-03T00:00:00Z,2026-08-28T00:00:00Z,true,true,true
+EXT2009 - Shared Android Device 236,Haziq Wong,haziq.wong235@example.com,,Pending Register,Android,2026-08-29T00:00:00Z,2026-07-29T00:00:00Z,false,true,true
+EXT2014 - Shared iOS Device 237,Alya Chong,alya.chong236@example.com,N/A,Registered,iOS,2025-11-11T00:00:00Z,2026-06-26T00:00:00Z,false,false,true
+EXT2008 - Shared Windows Device 238,Sarah Hassan,sarah.hassan237@example.com,N/A,Registered,Windows,2026-03-25T00:00:00Z,2026-05-30T00:00:00Z,false,true,true
+EXT2009 - Shared Android Device 239,Daniel Lee,daniel.lee238@example.com,N/A,Pending Register,Android,2026-10-10T00:00:00Z,2026-08-14T00:00:00Z,false,true,true
+EXT2013 - Shared Windows Device 240,Luqman Ahmad,luqman.ahmad239@example.com,N/A,Registered,Windows,2026-03-17T00:00:00Z,2026-10-21T00:00:00Z,false,true,true
+EXT2013 - Shared Windows Device 241,Hana Hassan,hana.hassan240@example.com,Microsoft Intune,Pending Register,Windows,2025-11-22T00:00:00Z,2026-05-21T00:00:00Z,true,false,true
+EXT2016 - Shared Windows Device 242,Alya Rahman,alya.rahman241@example.com,Microsoft Intune,Pending Register,Windows,2026-08-19T00:00:00Z,2026-05-29T00:00:00Z,true,true,true
+EXT2004 - Shared Android Device 243,Amira Ahmad,amira.ahmad242@example.com,N/A,Registered,Android,2026-04-18T00:00:00Z,2026-06-08T00:00:00Z,false,false,true
+EXT2004 - Shared iOS Device 244,Amira Ahmad,amira.ahmad243@example.com,N/A,Registered,iOS,2026-03-18T00:00:00Z,2026-10-12T00:00:00Z,false,true,true
+EXT2011 - Shared iOS Device 245,Irfan Lim,irfan.lim244@example.com,,Registered,iOS,2026-09-03T00:00:00Z,2026-10-25T00:00:00Z,false,false,true
+EXT2016 - Shared Windows Device 246,Sofia Wong,sofia.wong245@example.com,Microsoft Intune,Pending Register,Windows,2025-09-30T00:00:00Z,2026-08-26T00:00:00Z,true,true,true
+EXT2019 - Shared Windows Device 247,Izzah Tan,izzah.tan246@example.com,,Registered,Windows,2026-08-30T00:00:00Z,2026-09-27T00:00:00Z,false,true,true
+EXT2005 - Shared iOS Device 248,Daniel Lee,daniel.lee247@example.com,N/A,Pending Register,iOS,2025-11-24T00:00:00Z,2026-08-04T00:00:00Z,false,true,false
+EXT2017 - Shared iOS Device 249,Alya Omar,,Microsoft Intune,Registered,iOS,2025-09-20T00:00:00Z,2026-07-31T00:00:00Z,true,false,true
+EXT2006 - Shared Android Device 250,Izzah Rahman,izzah.rahman249@example.com,,Registered,Android,2026-04-30T00:00:00Z,2026-06-12T00:00:00Z,false,true,true
